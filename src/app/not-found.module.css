@@ -1,0 +1,38 @@
+.main {
+  display: grid;
+  justify-items: start;
+  align-content: center;
+  gap: 0.55rem;
+  min-height: 60vh;
+  padding-block: 4.25rem 5.25rem;
+}
+
+.title {
+  margin-block: 0.3rem 0.4rem;
+  font-family: var(--display);
+  font-size: clamp(2.7rem, 9vw, 5.2rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+
+.description {
+  max-width: 32rem;
+  color: var(--muted);
+  font-size: clamp(1rem, 2vw, 1.1rem);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.85rem;
+}
+
+@media (min-width: 28rem) {
+  .actions {
+    gap: 0.65rem;
+  }
+}

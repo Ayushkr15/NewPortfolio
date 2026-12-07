@@ -1,0 +1,146 @@
+.main {
+  padding-block: 1.7rem 3.9rem;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.backLink:hover {
+  color: var(--accent);
+}
+
+.article {
+  display: grid;
+  padding-block: 0.55rem 0;
+}
+
+.header {
+  display: grid;
+  gap: 0.2rem;
+  padding-block: 0.9rem 1.55rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.titleRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-block: 0.55rem 0.7rem;
+}
+
+.title {
+  font-family: var(--display);
+  font-size: clamp(2.5rem, 7.5vw, 4.6rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.32rem 0.62rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-family: var(--label);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.status::before {
+  content: "";
+  width: 0.35rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.summary {
+  max-width: 34rem;
+  color: var(--muted);
+  font-size: clamp(1rem, 2vw, 1.1rem);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.grid {
+  display: grid;
+  gap: 1.9rem;
+  padding-block: 1.7rem 0;
+}
+
+.body {
+  display: grid;
+  gap: 1.85rem;
+  align-content: start;
+  min-width: 0;
+}
+
+/* Composed with the global .eyebrow utility; only overrides its color. */
+.sectionLabel {
+  color: var(--accent);
+}
+
+.sectionBody {
+  max-width: 36rem;
+  line-height: 1.7;
+}
+
+.sources {
+  display: grid;
+  gap: 0.1rem;
+  justify-items: start;
+}
+
+.sources a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.25rem;
+  color: var(--foreground);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.sources a:hover {
+  color: var(--accent);
+}
+
+.sources svg {
+  color: var(--accent);
+}
+
+@media (min-width: 48rem) {
+  .main {
+    padding-block: 2.35rem 4.6rem;
+  }
+
+  .article {
+    padding-block: 1rem 0;
+  }
+
+  .header {
+    padding-block: 1.05rem 1.85rem;
+  }
+
+  .title {
+    font-size: clamp(3.4rem, 6vw, 5.4rem);
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.94fr);
+    gap: 3.5rem;
+    padding-block: 2.1rem 0;
+  }
+}
