@@ -37,7 +37,7 @@ const nameLastLine = "Sinha";
 export const site = {
   name: `${nameFirstLine} ${nameLastLine}`,
   shortName: "Ayush",
-  url: "https://ayush.study",
+  url: "https://sinhaayush.dev",
   pitch:
     "Full-stack developer at YourDOST. I build with React, Flutter, Java, Spring Boot, and MySQL.",
   emailAddress: "ayushkr1322@gmail.com",

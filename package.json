@@ -2,7 +2,7 @@
   "name": "ayush-portfolio",
   "version": "0.1.0",
   "private": true,
-  "description": "Portfolio for Ayush Kumar Sinha at ayush.study",
+  "description": "Portfolio for Ayush Kumar Sinha at sinhaayush.dev",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
